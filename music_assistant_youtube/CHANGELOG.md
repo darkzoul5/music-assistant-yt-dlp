@@ -1,3 +1,6 @@
+## 2.10.14-patch.cd96b1e
+- chore: bump upstream MA to 2.10.14
+
 ## 2.10.14
 - Upstream Music Assistant server update to 2.10.14
 
