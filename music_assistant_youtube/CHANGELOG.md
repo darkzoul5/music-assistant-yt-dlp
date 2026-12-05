@@ -1,3 +1,6 @@
+## 2.10.15-patch.6607801
+- chore: bump upstream MA to 2.10.15
+
 ## 2.10.15
 - Upstream Music Assistant server update to 2.10.15
 
